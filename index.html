@@ -152,27 +152,90 @@ pieces:mk([['p501','Levi’s 501 média','calca','#4a76a8'],['p511','Levi’s 51
 ['ppolo','Polo branca','polo','#f3f3ee'],['plr','Camisa de linho rosa','camisa','#d9a9b4'],['plb','Camisa de linho branca','camisa','#f5f5f2'],['pox','Oxford azul-clara (manga curta)','camisa','#a9c3e2'],['pox2','Oxford azul-clara (manga longa)','camisa','#a9c3e2',1],['ppet','Camisa azul-petróleo','camisa','#1f6f7a'],['pam','Camisa amarelo-palha','camisa','#e6d49a'],
 ['pctw','Camiseta branca','camiseta','#f7f7f7'],['phen','Henley terroso','camiseta','#b8a98c'],['pgola','Gola alta preta','camiseta','#1a1a1a'],['psuper','Suéter peruano','malha','#e9e3d3'],
 ['pjm','Jaqueta marrom','casaco','#6b4a32'],['ppat','Patagonia azul','casaco','#2f3fa0'],['pcv','Corta-vento azul-claro','casaco','#6c97b8'],['pfl','Fleece azul','casaco','#5d6f8a'],
-['tvl','Rainha VL branco','tenis','#f2f2f2'],['tbl','Nike Blazer Low','tenis','#e8e4d8'],['tbm','Nike Blazer Mid','tenis','#e8e4d8'],['tco','Nike Cortez','tenis','#ededed'],['tad','Adidas verde musgo','tenis','#5e6b43'],['tnb','New Balance 574','tenis','#a8323a'],['tva','Vans Authentic azul','tenis','#5f86a8'],['pjp','Jeans preta','calca','#1c1c1f'],['pbm','Bermuda areia','bermuda','#d8c3a0']],([id,n,k,c,ml])=>({id,n,k,c,ml:ml?1:0})),
-looks:mk([['Calor simples',['p501','ppolo','tvl'],24,50,ALL],['Linho rosa',['pkh','plr','tvl'],24,50,['casual','encontro','jantar'],0,1],['Linho branco',['pkh','plb','tbl'],23,50,['jantar','encontro','casual']],
-['Oxford e jeans',['p501','pox','tco'],21,50,['casual','trabalho','encontro']],['Trabalho no calor',['pkh','ppolo','tvl'],20,50,['trabalho'],'Ainda sem bota: é a próxima compra.'],
-['Workwear leve',['pkh','ppet','pctw','tco'],17,26,['casual','encontro','jantar']],['Tom sobre tom',['pfat','phen','tad'],17,26,['casual']],['Jeans escuro',['p511','phen','pjm','tbm'],14,22,ALL],
-['Noite fresca',['p511','pctw','psuper','tbm'],0,18,ALL],['Frio',['p501','pgola','pjm','tbm'],0,16,['jantar','encontro','trabalho']],['Frio casual',['p501','pctw','pfl','tnb'],0,16,['casual']],['Ponto vermelho',['p501','ppolo','tnb'],20,50,['casual','encontro','jantar']],['Cáqui e vermelho',['pkh','pox','tnb'],21,50,['casual','encontro']],['Petróleo e vermelho',['p511','pctw','ppet','tnb'],17,27,['casual','encontro','jantar'],0,1],['Rosa e verde',['pfat','plr','tad'],22,50,['casual','encontro'],0,1],['Palha e jeans',['p501','pam','tbl'],22,50,['casual','encontro'],0,1],['Vans e cáqui',['pkh','ppolo','tva'],22,50,['casual','encontro','trabalho']],['Vans e linho branco',['p511','plb','tva'],23,50,['casual','encontro','jantar']],['Vans e rosa',['pkh','plr','tva'],24,50,['casual','encontro'],0,1],
-['Bermuda e polo',['pbm','ppolo','tvl'],25,50,['casual']],['Bermuda e linho',['pbm','plb','tbl'],25,50,['casual','encontro']],['Areia e terroso',['pbm','phen','tad'],25,50,['casual']],
-['Jeans preta e polo',['pjp','ppolo','tbl'],17,28,['casual','encontro','jantar']],['Jeans preta e gola alta',['pjp','pgola','pjm','tbm'],0,16,['jantar','encontro']],
-['Fatigue e polo',['pfat','ppolo','tco'],17,27,['casual','trabalho']],['Fatigue e Oxford longa',['pfat','pox2','tad'],14,24,['casual','trabalho','encontro']],
-['Oxford longa e cáqui',['pkh','pox2','tco'],16,26,['trabalho','casual']],['Oxford longa e jeans escuro',['p511','pox2','tbl'],14,24,['trabalho','jantar','encontro']]],([n,p,a,b,o,x,bd],i)=>({id:'d'+i,n,p,t:[a,b],o,x,b:!!bd})),
+['tvl','Rainha VL branco','tenis','#f2f2f2'],['tbl','Nike Blazer Low','tenis','#e8e4d8'],['tbm','Nike Blazer Mid','tenis','#e8e4d8'],['tco','Nike Cortez','tenis','#ededed'],['tad','Adidas verde musgo','tenis','#5e6b43'],['tnb','New Balance 574','tenis','#a8323a'],['tva','Vans Authentic azul','tenis','#5f86a8'],['pjp','Jeans preta','calca','#1c1c1f'],['pbm','Bermuda areia','bermuda','#d8c3a0'],['pol','Oxford listrada (manga longa)','camisa','#b4c4da',1],['pchn','Chino loose pleated','calca','#b8aa7c'],['pcp','Camp shirt azul-claro','camisa','#8498b8'],['pctp','Camiseta preta','camiseta','#1a1a1a'],['pcva','Corta-vento amarelo','casaco','#e8c23a'],['pcvn','Corta-vento amarelo neon','casaco','#d4e82a'],['pbo','Bomber cinza (moletom)','casaco','#8a8d91'],['pmza','Moletom Adidas azul','casaco','#2f4a7a'],['pmzp','Moletom Adidas preto','casaco','#1e1e1e']],([id,n,k,c,ml])=>({id,n,k,c,ml:ml?1:0})),
+looks:mk([["d0","Calor simples",["ppolo","p501","tvl"],24,50,["casual","trabalho"],"",2],
+["d1","Linho rosa",["plr","pkh","tvl"],24,50,["casual","encontro","jantar"],"",3],
+["d2","Linho branco",["plb","pkh","tbl"],23,50,["jantar","encontro","casual"],"",1],
+["d3","Oxford e jeans",["pox","p501","tco"],21,50,["casual","trabalho","encontro"],"",2],
+["d4","Trabalho no calor",["ppolo","pkh","tvl"],20,50,["trabalho"],"Ainda sem bota: é a próxima compra.",2],
+["d5","Workwear leve",["ppet","pctw","pkh","tco"],19,26,["casual","encontro","jantar"],"",2],
+["d6","Tom sobre tom",["phen","pfat","tad"],17,26,["casual"],"",1],
+["d7","Jeans escuro",["pjm","phen","p511","tbm"],14,22,["casual","jantar","encontro"],"",2],
+["d8","Noite fresca",["psuper","pctw","p511","tbm"],10,18,["casual","jantar","encontro"],"",2],
+["d9","Frio",["pjm","pgola","p501","tbm"],0,16,["jantar","encontro","trabalho"],"",2],
+["d10","Frio casual",["pfl","pctw","p501","tnb"],0,16,["casual"],"",2],
+["d11","Ponto vermelho",["ppolo","p501","tnb"],20,50,["casual","encontro","jantar"],"",2],
+["d12","Cáqui e vermelho",["pox","pkh","tnb"],21,50,["casual","encontro"],"",2],
+["d13","Petróleo e vermelho",["pctw","ppet","p511","tnb"],19,27,["casual","encontro","jantar"],"",3],
+["d14","Rosa e verde",["plr","pfat","tad"],22,28,["casual","encontro"],"",3],
+["d15","Palha e jeans",["pam","p501","tbl"],22,50,["casual","encontro"],"",3],
+["d16","Vans e cáqui",["ppolo","pkh","tva"],22,50,["casual","encontro","trabalho"],"",2],
+["d17","Vans e linho branco",["plb","p511","tva"],23,28,["casual","encontro","jantar"],"",2],
+["d18","Vans e rosa",["plr","pkh","tva"],24,50,["casual","encontro"],"",3],
+["d19","Bermuda e polo",["ppolo","pbm","tvl"],25,50,["casual"],"",2],
+["d20","Bermuda e linho",["plb","pbm","tbl"],25,50,["casual","encontro"],"",2],
+["d28","Areia e Oxford",["pox","pbm","tad"],25,50,["casual"],"",2],
+["d22","Jeans preta e polo",["ppolo","pjp","tbl"],19,28,["casual","encontro","jantar"],"",2],
+["d23","Jeans preta e gola alta",["pjm","pgola","pjp","tbm"],0,16,["jantar","encontro"],"Marrom com preto é o par mais fraco; o marrom rende mais com jeans azul (ver Jeans escuro).",1],
+["d24","Fatigue e polo",["ppolo","pfat","tco"],19,27,["casual","trabalho"],"",2],
+["d25","Fatigue e Oxford longa",["pox2","pfat","tad"],14,24,["casual","trabalho","encontro"],"",2],
+["d26","Oxford longa e cáqui",["pox2","pkh","tco"],16,26,["trabalho","casual"],"",2],
+["d27","Oxford longa e jeans escuro",["pox2","p511","tbl"],14,24,["trabalho","jantar","encontro"],"",2],
+["d29","Oxford, cáqui e Patagonia",["ppat","pox2","pkh","tco"],14,20,["casual","trabalho"],"Usa a Patagonia no fim de tarde com vento.",2],
+["d30","Fatigue e corta-vento",["pcv","phen","pfat","tad"],14,21,["casual"],"Usa o corta-vento azul-claro, que não estava em nenhum look.",2],
+["d31","Palha e Patagonia",["ppat","pam","p511","tbl"],17,22,["casual","encontro"],"Amarelo + azul: opção ousada para meia-estação.",3],
+["d32","Suéter e vermelho",["psuper","pctw","pkh","tnb"],12,19,["casual","encontro"],"Ousado no frio, com o 574 vermelho.",3],
+["d33","Frio forte",["pjm","psuper","pgola","p511","tbm"],0,12,["casual","trabalho","jantar","encontro"],"Três camadas para o frio de verdade.",1],
+["d34","Oxford longa e 501",["pox2","p501","tbl"],15,24,["casual","jantar","encontro"],"Mais uma opção de manga longa para jantar.",2],
+["d35","Bermuda e rosa",["plr","pbm","tva"],26,50,["casual","encontro"],"Linho com bermuda para calor forte.",3],
+["d36","Bermuda e vermelho",["ppolo","pbm","tnb"],25,50,["casual"],"574 vermelho no calor.",2],
+["d37","Oxford aberta e cáqui",["pctw","pox","pkh","tbl"],19,30,["casual","trabalho","encontro"],"Camisa aberta sobre camiseta branca.",2],
+["d38","Oxford aberta e vermelho",["pctw","pox","p511","tnb"],19,30,["casual","encontro","jantar"],"Camisa aberta sobre camiseta branca.",2],
+["d39","Palha aberta e jeans",["pctw","pam","p501","tva"],19,30,["casual","encontro"],"Camisa aberta sobre camiseta branca.",3],
+["d40","Rosa aberta e jeans escuro",["pctw","plr","p511","tbl"],19,28,["casual","encontro","jantar"],"Camisa aberta sobre camiseta branca.",3],
+["d41","Linho branco aberto e fatigue",["pctw","plb","pfat","tad"],19,28,["casual","encontro"],"Branco sobre branco; o verde da fatigue e do tênis dá o contraste.",1],
+["d42","Chino largo e camiseta",["pctw","pchn","tbl"],20,30,["casual","encontro"],"Como na foto do produto: camiseta branca, chino largo e tênis baixo.",1],
+["d43","Listrada e chino largo",["pol","pchn","tco"],16,26,["casual","trabalho","encontro"],"Barra dobrada.",2],
+["d44","Listrada e 501",["pol","p501","tbl"],15,24,["casual","trabalho","encontro"],"Clássico Ivy: oxford e jeans.",2],
+["d45","Listrada e vermelho",["pol","p511","tnb"],15,24,["casual","jantar","encontro"],"",2],
+["d46","Camp aberta e chino",["pctw","pcp","pchn","tnb"],19,30,["casual","encontro"],"Camisa camp aberta sobre camiseta branca; muito volume (camp boxy + chino largo), vale testar no espelho.",2],
+["d47","Camp e jeans escuro",["pcp","p511","tbl"],23,28,["casual","jantar","encontro"],"Camp fechada, sozinha.",2],
+["d48","Camp e bermuda",["pcp","pbm","tbl"],26,50,["casual","encontro"],"",2],
+["d49","Oxford sob suéter e cáqui",["psuper","pox2","pkh","tco"],10,18,["casual","trabalho","encontro"],"Clássico Ivy: gola da camisa aparecendo sobre o suéter.",2],
+["d50","Listrada sob suéter e 501",["psuper","pol","p501","tbl"],10,18,["casual","jantar","encontro"],"Gola da camisa por cima do suéter.",2],
+["d51","Marrom, Oxford e chino",["pjm","pox2","pchn","tbm"],12,20,["trabalho","jantar","encontro"],"Marrom, azul-claro e bege; o mais arrumado sem terno. Com bota, ganha mais.",2],
+["d52","Gola alta e cáqui",["pgola","pkh","tbm"],14,20,["casual","jantar","encontro"],"Minimalista: preto + bege + tênis claro.",1],
+["d53","Preto e linho branco aberto",["pctp","plb","pjp","tbl"],21,30,["casual","jantar","encontro"],"Versão noite do look de camisa aberta sobre camiseta.",2],
+["d54","Preto e palha aberto",["pctp","pam","pjp","tco"],21,30,["jantar","encontro"],"Amarelo-palha sobre preto.",3],
+["d55","Camp aberta e 501",["pctw","pcp","p501","tvl"],19,30,["casual","encontro"],"Azul sobre azul; a camp é mais escura que o jeans, então tem contraste.",2],
+["d56","Henley e chino largo",["phen","pchn","tad"],18,27,["casual"],"Tom sobre tom em bege.",1],
+["d57","Fleece e fatigue",["pfl","pctw","pfat","tco"],5,16,["casual"],"",2],
+["d58","Patagonia e fatigue",["ppat","pctw","pfat","tbl"],14,21,["casual"],"",2],
+["d59","Corta-vento amarelo e 511",["pcva","pctw","p511","tco"],14,22,["casual"],"Amarelo como ponto de cor.",3],
+["d60","Moletom preto e fatigue",["pmzp","pctw","pfat","tbl"],8,18,["casual"],"Preto com verde musgo, como você já usa.",2],
+["d61","Moletom preto e vermelho",["pmzp","pctw","p501","tnb"],8,18,["casual"],"Preto, azul e um ponto vermelho no tênis.",2],
+["d62","Moletom azul e cáqui",["pmza","pctw","pkh","tco"],8,18,["casual"],"",2],
+["d63","Moletom azul e fatigue",["pmza","pctw","pfat","tad"],8,18,["casual"],"Azul com verde musgo; sem muito contraste.",2],
+["d64","Bomber cinza e jeans escuro",["pbo","pctw","p511","tbm"],8,18,["casual","encontro"],"",1],
+["d65","Bomber cinza e cáqui",["pbo","phen","pkh","tbl"],8,18,["casual"],"Cinza com tons terrosos.",1],
+["d66","Moletom e corta-vento preto e fatigue",["pcv","pmzp","pctw","pfat","tbm"],0,13,["casual"],"Moletom por baixo e corta-vento por cima: o corta-vento segura o vento e a umidade.",2],
+["d67","Moletom azul e corta-vento amarelo",["pcva","pmza","pctw","p501","tco"],0,13,["casual"],"Amarelo por cima do azul.",3],
+["d68","Moletom azul, corta-vento e vermelho",["pcv","pmza","pctw","pkh","tnb"],0,13,["casual"],"Azul sobre azul, com o 574 vermelho de ponto de cor.",2]],([id,n,p,a,b,o,x,lv])=>({id,n,p,t:[a,b],o,x,lv,b:lv===3})),
 perf:mk([['Granado Bossa','cítrico, marinho e floral solar',22,50,['casual','encontro','jantar']],['O Boticário Insensatez','cítrico fresco, colônia leve',22,50,['casual','trabalho']],['Granado Folha de Laranjeira','cítrico verde com hortelã e musgo',18,50,['casual','trabalho']],
 ['Phebo Brisa','cítrico e néroli, limpo e amadeirado',22,50,['casual']],['Brésil Mergulho Energizante','aquático fresco (palpite)',24,50,['casual']],['Brésil Sorriso Sincero','aromático: lavanda, figo e noz-moscada',18,50,['casual','trabalho']],
 ['Amyi 2.11','floral fresco, unissex',16,50,['trabalho','jantar','encontro','casual'],1],['Perfumistta Sal Marinho','marinho mineral: sal, algas e sálvia',22,50,['casual','trabalho']],['Perfumistta Sândalo e Gengibre','amadeirado especiado: gengibre, incenso, vetiver e sândalo',14,34,['trabalho','jantar','encontro'],1]],([n,d,a,b,o,x])=>({n,d,t:[a,b],o,x:!!x}))};
 function fix(d){if(!d||!Array.isArray(d.pieces))return null;const n2=x=>Array.isArray(x)&&x.length===2&&x.every(Number.isFinite);
- d.pieces=d.pieces.filter(p=>p&&typeof p.id==='string'&&typeof p.n==='string');d.pieces.forEach(p=>{if(!KIND[p.k])p.k='camiseta';if(typeof p.c!=='string')p.c='#b9a577'});
- d.looks=(Array.isArray(d.looks)?d.looks:[]).filter(l=>l&&typeof l.id==='string'&&typeof l.n==='string'&&Array.isArray(l.p)&&n2(l.t)&&Array.isArray(l.o));d.looks.forEach(l=>{l.o=l.o.filter(o=>OCC[o])});
+ const seen=new Set();d.pieces=d.pieces.filter(p=>p&&typeof p.id==='string'&&typeof p.n==='string'&&!seen.has(p.id)&&seen.add(p.id));d.pieces.forEach(p=>{if(!KIND[p.k])p.k='camiseta';if(typeof p.c!=='string')p.c='#b9a577'});
+ d.looks=(Array.isArray(d.looks)?d.looks:[]).filter(l=>l&&typeof l.id==='string'&&typeof l.n==='string'&&Array.isArray(l.p)&&n2(l.t)&&Array.isArray(l.o));d.looks.forEach(l=>{l.o=l.o.filter(o=>OCC[o]);l.p=l.p.filter(id=>seen.has(id));if(l.t[0]>l.t[1])l.t=[l.t[1],l.t[0]]});d.looks=d.looks.filter(l=>l.p.length);
  d.perf=(Array.isArray(d.perf)?d.perf:[]).filter(f=>f&&typeof f.n==='string'&&n2(f.t)&&Array.isArray(f.o));d.perf.forEach(f=>{if(typeof f.d!=='string')f.d=''});
  if(d.h)d.h=(Array.isArray(d.h)?d.h:[]).filter(x=>x&&typeof x.d==='string');return d}
 let S;try{S=JSON.parse(localStorage.getItem('vestir2'))}catch(e){}
 {const raw=JSON.stringify(S),f=fix(S);if(f&&raw!==JSON.stringify(f)){try{localStorage.setItem('vestir2_bad',raw)}catch(e){}}S=f&&f.pieces.length?f:JSON.parse(JSON.stringify(DEF))}
-const save=()=>{try{localStorage.setItem('vestir2',JSON.stringify(S))}catch(e){}};
-if(S.v!==7){DEF.pieces.forEach(p=>{if(!S.pieces.some(q=>q.id===p.id))S.pieces.push(p)});DEF.looks.forEach(l=>{const o=S.looks.find(q=>q.id===l.id);if(!o)S.looks.push(l);else if(o.b==null&&l.b)o.b=1});DEF.perf.forEach(p=>{const o=S.perf.find(q=>q.n===p.n);if(!o)S.perf.push(p);else if(/palpite/.test(o.d)&&!/palpite/.test(p.d))o.d=p.d});const px=S.pieces.find(q=>q.id==='pox');if(px&&px.n==='Oxford azul-clara')px.n='Oxford azul-clara (manga curta)';const d4=S.looks.find(q=>q.id==='d4');if(d4&&/manga longa/.test(d4.x||''))d4.x='Ainda sem bota: é a próxima compra.';S.v=7;save()}
+const save=()=>{try{localStorage.setItem('vestir2',JSON.stringify(S));return true}catch(e){if(!save.w){save.w=1;setTimeout(()=>toast('Não foi possível salvar neste aparelho (armazenamento cheio ou bloqueado). Baixe um backup agora.'),400)}return false}};
+if((S.v||0)<8){DEF.pieces.forEach(p=>{if(!S.pieces.some(q=>q.id===p.id))S.pieces.push(p)});DEF.looks.forEach(l=>{const o=S.looks.find(q=>q.id===l.id);if(!o)S.looks.push(l);else if(o.b==null&&l.b)o.b=1});DEF.perf.forEach(p=>{const o=S.perf.find(q=>q.n===p.n);if(!o)S.perf.push(p);else if(/palpite/.test(o.d)&&!/palpite/.test(p.d))o.d=p.d});const px=S.pieces.find(q=>q.id==='pox');if(px&&px.n==='Oxford azul-clara')px.n='Oxford azul-clara (manga curta)';const d4=S.looks.find(q=>q.id==='d4');if(d4&&/manga longa/.test(d4.x||''))d4.x='Ainda sem bota: é a próxima compra.';const rm=["d21"],pt=[["d0",{"o":["casual","trabalho"]},{"o":["casual","trabalho","jantar","encontro"]}],["d2",{"lv":1},{"lv":2}],["d5",{"t":[19,26]},{"t":[17,26]}],["d6",{"lv":1},{"lv":2}],["d7",{"o":["casual","jantar","encontro"]},{"o":["casual","trabalho","jantar","encontro"]}],["d8",{"t":[10,18],"o":["casual","jantar","encontro"]},{"t":[0,18],"o":["casual","trabalho","jantar","encontro"]}],["d13",{"t":[19,27]},{"t":[17,27]}],["d14",{"t":[22,28]},{"t":[22,50]}],["d17",{"t":[23,28]},{"t":[23,50]}],["d22",{"t":[19,28]},{"t":[17,28]}],["d23",{"lv":1,"x":"Marrom com preto é o par mais fraco; o marrom rende mais com jeans azul (ver Jeans escuro)."},{"lv":2,"x":""}],["d24",{"t":[19,27]},{"t":[17,27]}]],eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),eqs=(a,b)=>eq([...a].sort(),[...b].sort());
+ rm.forEach(id=>{const i=S.looks.findIndex(q=>q.id===id),d=DEF.looks.find(q=>q.id===id);if(i>=0&&!d&&S.looks[i].p.length&&S.looks[i].n==='Areia e terroso'&&eq(S.looks[i].p,['pbm','phen','tad'])&&eq(S.looks[i].t,[25,50]))S.looks.splice(i,1)});
+ pt.forEach(([id,to,was])=>{const o=S.looks.find(q=>q.id===id);if(!o)return;for(const f in to){const cu=f==='lv'?(o.lv||(o.b?3:2)):f==='x'?(o.x||''):o[f],wa=was[f];if(f==='o'?eqs(cu,wa):eq(cu,wa))o[f]=to[f]}if('lv'in to)o.b=to.lv===3});
+ S.v=8;save()}
 const $=id=>document.getElementById(id),P=id=>S.pieces.find(p=>p.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let occ='casual',W=null,idx=0,v=0,tone=2,back=null,RN=0,RH=null,LOC=null,pin='',last=0,cur=null,D=[null,null],day=0,M=[];try{occ=localStorage.getItem('occ')||occ;tone=+localStorage.getItem('tone')||2;back=+localStorage.getItem('back')||null;LOC=JSON.parse(localStorage.getItem('loc')||'null')}catch(e){}
@@ -201,7 +264,7 @@ function chart(a,h,ph,t){const g=i=>Math.min(Math.max(i,0),a.length-1),hs=(t?[9,
  $('chart').setAttribute('role','list');$('chart').setAttribute('aria-label','Temperatura ao longo do dia');
  $('chart').innerHTML=hs.map((x,j)=>{const i=g(x),r=Math.round(ph[i]||0);return '<div class="hc" role="listitem"><b>'+Math.round(a[i])+'°</b><i'+(j===0&&!t?' class="on"':'')+' style="height:'+Math.round(sc(a[i]))+'px"></i><small>'+(j||t?x+'h':'agora')+'</small><small>'+(r>=30?r+'%':'')+'</small></div>'}).join('')}
 function sl(x,T,E,night){
- const L=x.l,ps=L.p.map(P).filter(Boolean).sort((a,b)=>ORD.indexOf(a.k)-ORD.indexOf(b.k)),c={tee:ps.some(p=>p.k==='camiseta'),sh:ps.some(p=>p.k==='camisa')},hasOut=ps.some(p=>p.k==='casaco'),cold=E<20&&T-E>=4,lay=[],ag=ago(L.id);
+ const L=x.l,ps=L.p.map(P).filter(Boolean).sort((a,b)=>ORD.indexOf(a.k)-ORD.indexOf(b.k)),c={tee:ps.some(p=>p.k==='camiseta'),sh:ps.some(p=>p.k==='camisa')},hasOut=ps.some(p=>p.k==='casaco'),cold=E<20&&T-E>=4&&!(ps.some(p=>p.k==='malha')&&E>=14),lay=[],ag=ago(L.id);
  if(!hasOut&&cold)lay.push(E<14?'psuper':(night||occ==='trabalho'?'pjm':'ppat'));
  if(RN>=50)lay.push('pcv');else if(W.wind>=28&&!hasOut&&!lay.length)lay.push('ppat');
  const ly=lay.map(P).filter(Boolean),n=[L.x,cold&&!hasOut?'Esfria até '+Math.round(E)+'° até a volta: leve a camada.':'',RN>=50?'Chuva provável'+(RH!=null?' por volta das '+RH+'h':'')+' ('+Math.round(RN)+'%).':''].filter(Boolean).join(' '),r=L.t[1]>=50?'acima de '+L.t[0]+'°':L.t[0]<=0?'até '+L.t[1]+'°':L.t[0]+'–'+L.t[1]+'°';
@@ -224,7 +287,7 @@ function render(){
  else{M=top.map(x=>x.l);idx=((idx%M.length)+M.length)%M.length;$('car').innerHTML=top.map(x=>sl(x,T,E,night)).join('');$('dots').innerHTML=M.length>1?M.map(()=>'<i></i>').join(''):'';go(idx,1)}
  $('lnote').textContent=M.length?pn:S.looks.length?'Nenhum look disponível: confira as peças na lavanderia em Ajustar.':'Nenhum look cadastrado. Crie um em Editar (engrenagem).';
  const sc=S.perf.map(p=>({p,s:(T>=p.t[0]&&T<=p.t[1]?2:-Math.abs(T-(p.t[0]+p.t[1])/2)/10)+(p.o.includes(occ)?1:0)+(night&&p.x?1:0)})).sort((a,b)=>b.s-a.s);
- $('perf').innerHTML=sc.slice(0,2).map((x,i)=>'<li><span><b>'+esc(x.p.n)+'</b><small>'+esc(x.p.d)+(i?' · alternativa':'')+'</small></span></li>').join('');
+ $('perf').innerHTML=sc.slice(0,2).map((x,i)=>'<li><span><b>'+esc(x.p.n)+'</b><small>'+esc(x.p.d)+(i?' · alternativa':'')+(T<x.p.t[0]||T>x.p.t[1]?' · fora da faixa':'')+'</small></span></li>').join('');
  $('pnote').textContent=sc.length&&!sc[0].p.x&&(T<16||(night&&T<20))?'Nenhum perfume seu é indicado para esse clima. Cadastre um mais quente em Editar (engrenagem).':'';
 }
 function setW(f,e,r,w,mx,hrs,h,ph,tm,cn){last=Date.now();if(hrs)$('manual').hidden=true;$('upd').textContent=hrs?'Atualizado às '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+(LOC&&LOC.name?' · '+LOC.name:''):'';D[0]={w:{feels:f,eve:Math.min(e,f),rain:r,wind:w},mx,hrs,h,ph,c:cn};D[1]=tm||null;$('dy').hidden=!tm;if(!tm)day=0;show(day)}
@@ -258,11 +321,11 @@ function useCount(n){const t0=new Date(today()).getTime(),c={},sn=new Set();(S.h
 function statsR(){const seg=$('stP');seg.innerHTML='';[30,60,90].forEach(n=>{const b=document.createElement('button');b.textContent=n+' dias';b.setAttribute('aria-pressed',n===sp);b.onclick=()=>{sp=n;statsR()};seg.appendChild(b)});
  const c=useCount(sp),mx=Math.max(1,...Object.values(c)),used=S.pieces.filter(p=>c[p.id]).sort((a,b)=>c[b.id]-c[a.id]),idle=S.pieces.filter(p=>!c[p.id]&&!p.off);
  $('stats').innerHTML='<div class="kick" style="margin:14px 0 6px">Mais usadas</div>'+(used.length?used.slice(0,10).map(p=>'<div class="us"><span class="un">'+esc(p.n)+'</span><span class="ub"><i style="width:'+Math.round(c[p.id]/mx*100)+'%"></i></span><b>'+c[p.id]+'×</b></div>').join('')+(used.length>10?'<p class="note">+ '+(used.length-10)+' outras peças usadas.</p>':''):'<p class="note">Sem registros neste período. Use "Usei este look hoje" ou "Usei outra coisa" na tela Hoje.</p>')+(used.length&&idle.length?'<div class="kick" style="margin:14px 0 6px">Paradas em '+sp+' dias ('+idle.length+')</div><p class="note" style="margin:0">'+idle.map(p=>esc(p.n)).join(', ')+'</p>':'');
- $('hist').innerHTML=(S.h||[]).map((x,i)=>[x,i]).sort((a,b)=>b[0].d.localeCompare(a[0].d)||b[1]-a[1]).slice(0,10).map(([x])=>{const l=S.looks.find(l=>l.id===x.id);return '<li><span>'+fd(x.d)+' · '+(x.o&&OCC[x.o]?OCC[x.o]+' · ':'')+'<b>'+esc(l?l.n:'Outra combinação')+'</b><small>'+esc(hp(x).map(P).filter(Boolean).map(p=>p.n).join(', '))+'</small></span><button data-h="'+esc(x.k||'')+'" aria-label="Remover registro de '+fd(x.d)+'">Remover</button></li>'}).join('')||'<li><small>Nenhum registro ainda.</small></li>'}
+ $('hist').innerHTML=(S.h||[]).map((x,i)=>[x,i]).sort((a,b)=>b[0].d.localeCompare(a[0].d)||b[1]-a[1]).slice(0,10).map(([x])=>{const l=S.looks.find(l=>l.id===x.id);return '<li><span>'+fd(x.d)+' · '+(x.o&&OCC[x.o]?OCC[x.o]+' · ':'')+'<b>'+esc(l?l.n:(x.nm||'Outra combinação'))+'</b><small>'+esc(x.pn&&x.pn.length?x.pn.join(', '):hp(x).map(P).filter(Boolean).map(p=>p.n).join(', '))+'</small></span><button data-h="'+esc(x.k||'')+'" aria-label="Remover registro de '+fd(x.d)+'">Remover</button></li>'}).join('')||'<li><small>Nenhum registro ainda.</small></li>'}
 function wP(){$('wp').innerHTML='';S.pieces.slice().sort((a,b)=>ORD.indexOf(a.k)-ORD.indexOf(b.k)).forEach(p=>{const b=document.createElement('button');b.className='chip';b.textContent=p.n;b.setAttribute('aria-pressed',wsel.has(p.id));b.onclick=()=>{wsel.has(p.id)?wsel.delete(p.id):wsel.add(p.id);b.setAttribute('aria-pressed',wsel.has(p.id));$('wn').textContent='· '+wsel.size};$('wp').appendChild(b)});$('wn').textContent=wsel.size?'· '+wsel.size:''}
 function openW(){lastF=document.activeElement;document.querySelector('main').inert=true;wocc=occ;wsel=new Set(day===0&&cur?cur.p.filter(P):[]);$('wd').value=$('wd').max=today();wP();wO();$('wsheet').hidden=$('scrim').hidden=false;$('wx').focus()}
 function saveW(){const d=$('wd').value||today(),t=today();if(!wsel.size){toast('Escolha ao menos uma peça.');return}if(d>t){toast('A data não pode ser no futuro.');return}
- const ps=[...wsel],sk=a=>a.slice().sort().join(),l=S.looks.find(l=>sk(l.p)===sk(ps)),s0=JSON.stringify(S.h||[]),e={k:uid(),d,p:ps,o:wocc};if(l)e.id=l.id;
+ const ps=[...wsel],sk=a=>a.slice().sort().join(),l=S.looks.find(l=>sk(l.p)===sk(ps)),s0=JSON.stringify(S.h||[]),e={k:uid(),d,p:ps,o:wocc,pn:ps.map(id=>(P(id)||{}).n).filter(Boolean)};if(l){e.id=l.id;e.nm=l.n}
  S.h=(S.h||[]).filter(x=>new Date(t)-new Date(x.d)<15552e6&&!(x.d===d&&sk(hp(x))===sk(ps)&&(x.o||'')===wocc)).concat(e);save();closeW();idx=0;render();if(!$('edit').hidden)editR();
  toast('Registrado em '+fd(d)+': '+ps.length+' peça(s).',()=>{S.h=JSON.parse(s0);save();render();if(!$('edit').hidden)editR()})}
 function wO(){$('wo').innerHTML='';ALL.forEach(k=>{const b=document.createElement('button');b.textContent=OCC[k];b.setAttribute('aria-pressed',k===wocc);b.onclick=()=>{wocc=k;wO()};$('wo').appendChild(b)})}
@@ -282,13 +345,13 @@ function editR(){pinOpts();statsR();
 $('pk').innerHTML=Object.keys(KIND).map(k=>'<option value="'+k+'">'+KIND[k]+'</option>').join('');
 tog($('lo'),ALL,selLo,k=>OCC[k]);tog($('fo'),ALL,selFo,k=>OCC[k]);
 function endEd(){ed=null;$('pn').value='';$('pml').checked=false;$('pa').textContent='Adicionar peça';$('px').hidden=true}
-$('eP').onclick=e=>{const d=e.target.dataset;if(d.e!=null){ed=+d.e;const p=S.pieces[ed];$('pn').value=p.n;$('pk').value=p.k;$('pc').value=p.c;$('pml').checked=!!p.ml;$('pa').textContent='Salvar alterações';$('px').hidden=false;$('pn').focus()}else if(d.i!=null)rm('pieces',+d.i)};
+$('eP').onclick=e=>{const d=e.target.dataset;if(d.e!=null){ed=+d.e;const p=S.pieces[ed];$('pn').value=p.n;$('pk').value=p.k;$('pc').value=p.c;$('pml').checked=!!p.ml;$('pa').textContent='Salvar alterações';$('px').hidden=false;$('pn').focus()}else if(d.i!=null){const i=+d.i,p=S.pieces[i],ls=S.looks.filter(l=>l.p.includes(p.id));if(ls.length&&!confirm('"'+p.n+'" está em '+ls.length+' look(s): '+ls.slice(0,4).map(l=>l.n).join(', ')+(ls.length>4?'…':'')+'. Ao remover, ela sai deles. Continuar? (Para só tirar de uso por um tempo, use "Na lavanderia" em Ajustar.)'))return;rm('pieces',i)}};
 $('px').onclick=endEd;
 $('eL').onclick=e=>{const d=e.target.dataset;if(d.e!=null)edL(+d.e);else if(d.i!=null)rm('looks',+d.i)};
 $('eF').onclick=e=>{const d=e.target.dataset;if(d.e!=null)edF(+d.e);else if(d.i!=null)rm('perf',+d.i)};
 $('pa').onclick=()=>{const n=$('pn').value.trim();if(!n){toast('Informe o nome da peça.');return}if(S.pieces.some((p,j)=>j!==ed&&p.n.toLowerCase()===n.toLowerCase())){toast('Já existe uma peça com esse nome.');return}if(ed!=null)Object.assign(S.pieces[ed],{n,k:$('pk').value,c:$('pc').value,ml:$('pml').checked?1:0});else S.pieces.push({id:uid(),n,k:$('pk').value,c:$('pc').value,ml:$('pml').checked?1:0});endEd();save();editR();render()};
 $('la').onclick=()=>{const n=$('ln').value.trim(),t=[+$('l0').value,+$('l1').value];if(!n||!selP.size||!selLo.size){toast('Informe um nome, ao menos uma peça e uma ocasião.');return}if(!(t[0]<=t[1])){toast('A faixa de temperatura está invertida.');return}
- const o={n,p:[...selP],t,o:[...selLo],lv:+$('lb').value};if(edLk!=null)Object.assign(S.looks[edLk],o);else S.looks.push(Object.assign({id:uid()},o));endLk();save();editR();render()};
+ const o={n,p:[...selP],t,o:[...selLo],lv:+$('lb').value};if(edLk!=null)Object.assign(S.looks[edLk],o);else S.looks.push(Object.assign({id:uid()},o));endLk();save();editR();render();{const ps=o.p.map(P).filter(Boolean),m=[];if(!ps.some(p=>p.k==='tenis'))m.push('calçado');if(!ps.some(p=>p.k==='calca'||p.k==='bermuda'))m.push('calça ou bermuda');if(m.length)toast('Look salvo, mas sem '+m.join(' e ')+'.')}};
 $('lx').onclick=endLk;
 $('fa').onclick=()=>{const n=$('fn').value.trim(),t=[+$('f0').value,+$('f1').value];if(!n||!selFo.size){toast('Informe o nome e ao menos uma ocasião.');return}if(!(t[0]<=t[1])){toast('A faixa de temperatura está invertida.');return}
  const o={n,d:$('fd').value.trim(),t,o:[...selFo],x:$('fx').checked};if(edFp!=null)Object.assign(S.perf[edFp],o);else S.perf.push(o);endFp();save();editR();render()};
@@ -302,7 +365,7 @@ $('br').onclick=()=>restore($('bk').value);
 $('bdl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='vestir-backup-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)};
 $('bim').onclick=()=>$('bf').click();
 $('bf').onchange=async e=>{const f=e.target.files[0];if(f)restore(await f.text());e.target.value=''};
-$('used').onclick=()=>{if(!cur||usedNow(cur))return;const L=cur,s0=JSON.stringify(S.h||[]),t=today();S.h=(S.h||[]).filter(x=>new Date(t)-new Date(x.d)<15552e6).concat({k:uid(),d:t,id:L.id,p:L.p.slice(),o:occ});save();idx=0;v=0;render();toast('Registrado: '+L.n+'.',()=>{S.h=JSON.parse(s0);save();render()})};
+$('used').onclick=()=>{if(!cur||usedNow(cur))return;const L=cur,s0=JSON.stringify(S.h||[]),t=today();S.h=(S.h||[]).filter(x=>new Date(t)-new Date(x.d)<15552e6).concat({k:uid(),d:t,id:L.id,p:L.p.slice(),o:occ,nm:L.n,pn:L.p.map(id=>(P(id)||{}).n).filter(Boolean)});save();idx=0;v=0;render();toast('Registrado: '+L.n+'.',()=>{S.h=JSON.parse(s0);save();render()})};
 $('bd').onclick=()=>{if(!confirm('Voltar ao padrão apaga todas as suas edições. Continuar?'))return;S=JSON.parse(JSON.stringify(DEF));save();editR();render()};
 // Navegação
 function tab(h){$('hoje').hidden=!h;$('edit').hidden=h;$('tH').setAttribute('aria-selected',h);$('tE').setAttribute('aria-selected',!h);$('eb').hidden=h;if(!h)editR();scrollTo(0,0)}
